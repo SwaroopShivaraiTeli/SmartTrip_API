@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Caches/artifacts your app makes
+distance_cache.json
+toll_osm_cache.json
+
+# Local secrets & config
+.env
+*.key
+*apikey*.txt
+google_api_key*.txt
+
+# Build/packaging
+dist/
+build/
